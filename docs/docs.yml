@@ -1,0 +1,15 @@
+site_name: Ubiquerg
+nav:
+  - Ubiquerg: README.md
+  - Reference:
+    - How to cite: /citations/
+    - API: code/python-api.md
+    - Changelog: changelog.md
+    - Support: https://github.com/pepkit/ubiquerg/issues
+
+renderers:
+  - hub-python-api:
+      package_root: ..
+      packages: [ubiquerg]
+      include: [code/python-api.md]
+      docstring_style: google
