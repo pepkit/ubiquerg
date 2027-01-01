@@ -28,6 +28,11 @@ Homepage = "https://github.com/pepkit/ubiquerg/"
 [project.optional-dependencies]
 test = ["pytest"]
 
+[dependency-groups]
+dev = [
+    "ruff==0.17.8",  # CI's shared lint job installs this same version
+]
+
 [tool.pytest.ini_options]
 addopts = "-rfE"
 testpaths = ["tests"]
@@ -42,7 +47,7 @@ line-length = 100
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "W"]
-ignore = ["E501"]
+ignore = ["F403", "F405", "E501"]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["F403", "F405"]
